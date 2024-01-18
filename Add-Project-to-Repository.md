@@ -15,12 +15,13 @@ To add the .NET MVC project to the repository, carry out the following steps.
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/275c2d82-22f2-428f-b566-2a3fcc7726b1" width="50%">
 
 4) In Git Bash execute the following commands to push the .NET MVC project to the git repository.
-
+ 
       `git add .`
 
       `git commit`
 
       `git push `
 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/4f832a36-8307-471e-bef6-c4751916d4a1" width="50%">
 
  
