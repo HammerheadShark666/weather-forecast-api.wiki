@@ -8,11 +8,7 @@ To add the .NET MVC project to the repository, carry out the following steps.
 2) Open Git Bash in the folder that you want to the project to be in and run the git clone command with the SSH value you copied.
 
       `git@github.com:HammerheadShark666/weather-forecast-api.git`
-
-     
-<img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/d2156893-4771-4f8f-9650-db20034fc8dc" width="50%">
-
-
+ 
 3) A folder for the repository will have been created, copy the .NET MVC project into the repository folder.  The repository folder should
    look like this.
 
