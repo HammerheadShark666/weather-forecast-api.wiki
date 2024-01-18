@@ -16,8 +16,7 @@ To add the .NET MVC project to the repository, carry out the following steps.
 3) A folder for the repository will have been created, copy the .NET MVC project into the repository folder.  The repository folder should
    look like this.
 
- 
-      <img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/5a49e044-d21f-4260-8c5d-db50f3d157ba" width="50%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/275c2d82-22f2-428f-b566-2a3fcc7726b1" width="50%">
 
 4) In Git Bash execute the following commands to push the .NET MVC project to the git repository.
 
