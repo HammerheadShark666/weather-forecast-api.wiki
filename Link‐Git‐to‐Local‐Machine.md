@@ -14,8 +14,7 @@ This is done with the following steps.
    command creates a pair of keys whose default file names are id_ed25519 and id_ed25519.pub and saves them in the user/.ssh folder.  The file with .pub 
    extension is the public key and the one without is the private key.
 
-
-   ![generate-ssh-key](https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/8b11ec9d-9787-47ec-9b36-1126de3e1fa9)
+<img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/8b11ec9d-9787-47ec-9b36-1126de3e1fa9" width="60%"> 
 
 2) Log into Git and in user settings, select SSH and GPG keys from the menu. Select New SSH Key.
 
