@@ -26,4 +26,5 @@ In the env section set the AZURE_WEBAPP_NAME to the Azure Web App name and the D
 
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/589d0cb4-72e0-4581-9f64-e95b0a7cdb30" width="50%"> 
 
+Commit the changes.  This will trigger the workflow.
  
