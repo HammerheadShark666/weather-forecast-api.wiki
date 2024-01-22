@@ -1,6 +1,6 @@
 ### CI/CD with Git and Azure
 
-This repository is used to demonstrate how to set up .NET, git and Azure to implement continuous integration/continuous deployment (CI/CD)
+This repository is used to demonstrate how to set up .NET, GitHub and Azure to implement continuous integration/continuous deployment (CI/CD)
 
 - [Create .NET MVC Project](./Create-.NET-MVC-Project)
 - [Create Git Repository](./Create-Git-Repository)
