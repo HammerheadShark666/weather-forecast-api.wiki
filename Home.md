@@ -6,9 +6,16 @@ This repository is used to demonstrate how to set up .NET, GitHub and Azure to i
 - [Create Git Repository](./Create-Git-Repository)
 - [Link GitHub to Local Machine](./Link-GitHub-to-Local-Machine)
 - [Add Project to Repository](./Add-Project-to-Repository)
-- [Create Web App in Azure](./Create-Web-App-in-Azure)
-- [Link Repository to Web App for continuous integration/continuous deployment](./Link-Repository-to-Web-App-for-continuous-integration-continuous-deployment)
+- [Create Postman Tests](./Create-Postman-Tests)
+- [Integrate Postman and GitHub](./Integrate-Postman-And-GitHub)
+- [Create Azure Container Repository](./Create-Azure-Container-Repository)
+- [Create Azure Web App](./Create-Azure-Web-App)
+- [Link-Azure Web App to Azure Container Repository](./Link-Azure-Web-App-To-Azure-Container-Repository)
+- [Create GitHub Workflow File](Create-GitHub-Workflow-File)
 - [Deploy repository to Web App](./Deploy-repository-to-Web-App)
+
+- [Link Repository to Web App for continuous integration/continuous deployment](./Link-Repository-to-Web-App-for-continuous-integration-continuous-deployment)
+
 - [Setup Unit Testing in Build](./Setup-Unit-Testing-in-Build)
 - [Setup Postman Integration Testing in Build](./Setup-Postman-Testing-in-Build)
 
