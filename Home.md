@@ -25,12 +25,12 @@ The following applications are used for this demo:
 - [.NET Api Project](./.NET-Api-Project)
 - [Create Git Repository](./Create-Git-Repository)
 - [Link GitHub to Local Machine](./Link-GitHub-to-Local-Machine)
-
+- [Add Project to Repository](./Add-Project-to-Repository)
 
 ###########################################################
 
 
-- [Add Project to Repository](./Add-Project-to-Repository)
+
 - [Create Postman Tests](./Create-Postman-Tests)
 - [Integrate Postman and GitHub](./Integrate-Postman-And-GitHub)
 - [Create Azure Container Repository](./Create-Azure-Container-Repository)
