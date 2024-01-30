@@ -3,7 +3,7 @@ To add the .NET Api project to the repository, carry out the following steps.
 
 1) In the repository main page click the Code button and copy the SSH value.
   
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/5088bcf5-fba6-42ad-a807-32397756a15a" width="50%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/5088bcf5-fba6-42ad-a807-32397756a15a" width="40%">
 
 2) Open Git Bash in the folder that you want to the project to be in and run the git clone command with the SSH value you copied.
 
