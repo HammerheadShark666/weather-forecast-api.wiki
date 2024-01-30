@@ -4,7 +4,22 @@ This repository is used to demonstrate how to set up continuous integration/cont
 
 The GitHub workflow carries out both unit testing and integration testing of Postman test. 
 
-- [Create .NET MVC Project](./Create-.NET-MVC-Project)
+The following applications are used for this demo:
+
+* Visual Studio
+* GitHub
+* * Pull Requests
+* * Actions
+* Postman
+* * Collections
+* * Integration
+* Azure
+* * Azure Container Registry
+* * Azure Container Registry WebHook
+* * App Service
+
+
+- [.NET Api Project](./.NET-Api-Project)
 - [Create Git Repository](./Create-Git-Repository)
 - [Link GitHub to Local Machine](./Link-GitHub-to-Local-Machine)
 - [Add Project to Repository](./Add-Project-to-Repository)
