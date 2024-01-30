@@ -1,6 +1,6 @@
 Once the project and the repository have been created, the project needs to be linked to the repository.
  
-This is done by cloning the repository to the local machine through ssh protocol, adding the MVC project to the 
+This is done by cloning the repository to the local machine through ssh protocol, adding the Api project to the 
 cloned project, and then pushing the cloned project to Git.
 
 This is done with the following steps.
