@@ -1,6 +1,6 @@
 ### CI/CD with Git and Azure
 
-This repository is used to demonstrate how to set up continuous integration/continuous deployment (CI/CD) to deploy a dockerized .NET Api Azure via GitHub.
+This repository is used to demo how to set up continuous integration/continuous deployment (CI/CD) to deploy a dockerized .NET Api Azure via GitHub.
 
 The GitHub workflow carries out both unit testing and integration testing of Postman test. 
 
@@ -22,7 +22,7 @@ The following applications/features where used for this demo:
 
 ### Stages
 
-The demonstration was set up using the following stages:
+The demon was set up using the following stages:
 
 - [.NET Api Project](./.NET-Api-Project)
 - [Create Git Repository](./Create-Git-Repository)
