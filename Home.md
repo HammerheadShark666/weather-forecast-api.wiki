@@ -21,10 +21,12 @@ The following applications are used for this demo:
 The demonstration was set up using the following process:
 
 - [.NET Api Project](./.NET-Api-Project)
-
-
-
 - [Create Git Repository](./Create-Git-Repository)
+
+
+
+
+
 - [Link GitHub to Local Machine](./Link-GitHub-to-Local-Machine)
 - [Add Project to Repository](./Add-Project-to-Repository)
 - [Create Postman Tests](./Create-Postman-Tests)
