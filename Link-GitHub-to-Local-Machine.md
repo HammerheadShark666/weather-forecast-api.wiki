@@ -26,7 +26,7 @@ This is done with the following steps.
    
    The saved SSH key will then show on the main page.
    
-   <img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/6615e8b0-d59c-4a17-af26-0c800c41916f" width="60%">  
+   <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/b0654bb1-ac84-46f5-ae19-f64755bcec84" width="60%">   
 
    You can test the connection by running the command: 
 
