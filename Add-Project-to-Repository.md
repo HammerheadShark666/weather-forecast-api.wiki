@@ -1,5 +1,5 @@
 
-To add the .NET MVC project to the repository, carry out the following steps.
+To add the .NET Api project to the repository, carry out the following steps.
 
 1) In the repository main page click the Code button and copy the SSH value.
   
@@ -9,7 +9,7 @@ To add the .NET MVC project to the repository, carry out the following steps.
 
       `git@github.com:HammerheadShark666/weather-forecast-api.git`
  
-3) A folder for the repository will have been created, copy the .NET MVC project into the repository folder.  The repository folder should
+3) A folder for the repository will have been created, copy the .NET Api project into the repository folder.  The repository folder should
    look like this.
 
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/275c2d82-22f2-428f-b566-2a3fcc7726b1" width="50%">
