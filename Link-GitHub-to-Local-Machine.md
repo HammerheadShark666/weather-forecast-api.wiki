@@ -14,7 +14,7 @@ This is done with the following steps.
    command creates a pair of keys whose default file names are id_ed25519 and id_ed25519.pub and saves them in the user/.ssh folder.  The file with .pub 
    extension is the public key and the one without is the private key.
 
-<img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/8b11ec9d-9787-47ec-9b36-1126de3e1fa9" width="60%"> 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/dd738b0f-aa86-4472-bb63-ed55291b2e13" width="60%"> 
 
 2) Log into Git and in user settings, select SSH and GPG keys from the menu. Select New SSH Key.
 
@@ -22,7 +22,7 @@ This is done with the following steps.
 
    Copy value in the id_ed25519.pub file and paste into the key field, the press Add SSH Key button.
     
-   <img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/ff2a74ab-5071-4b67-b59b-2c04c5969640" width="60%">  
+   <img src="https://github.com/HammerheadShark666/ci-cd-demo/assets/103519731/ff2a74ab-5071-4b67-b59b-2c04c5969640" width="40%">  
    
    The saved SSH key will then show on the main page.
    
