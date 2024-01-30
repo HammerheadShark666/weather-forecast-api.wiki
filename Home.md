@@ -4,7 +4,7 @@ This repository is used to demonstrate how to set up continuous integration/cont
 
 The GitHub workflow carries out both unit testing and integration testing of Postman test. 
 
-The following applications are used for this demo:
+The following applications/features where used for this demo:
 
 * Visual Studio
 * GitHub
