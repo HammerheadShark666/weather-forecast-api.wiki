@@ -20,8 +20,6 @@ To integrate Postman into GitHub:
  
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/2ac5c0d9-1e98-4362-8053-af4e7b9920ea" width="60%"> 
  
-
-
-
+5) Now whenever changes are made to the collection HTTP requests, the collection will be pushed to the GitHub repository.
 
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/54362f0b-fd96-46f3-9eed-3834449d1fc0" width="60%"> 
