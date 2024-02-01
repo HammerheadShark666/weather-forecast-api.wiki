@@ -18,9 +18,9 @@ Add the following variables to App Settings:
 
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/abeeb5a1-8aba-48fb-93bf-5b65e507805f" width="50%"> 
 
-For the Docker variables add the server name, username and password word that where created in the Container Registry.
+For the Docker variables add the server name, username and password that where created in the Container Registry.
 
-For the WEBSITES_PORT variable set it to the port that was declared in the docker-compose.yml file in the GitHub repository, in this case it was 8080.
+For the WEBSITES_PORT variable, set it to the port that was declared in the docker-compose.yml file in the GitHub repository, in this case it was 8080.
 
 
 
