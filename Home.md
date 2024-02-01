@@ -50,10 +50,8 @@ The demon was set up using the following stages:
 
 
 - [Deploy repository to Web App](./Deploy-repository-to-Web-App)
-- [Setup Unit Testing in Build](./Setup-Unit-Testing-in-Build)
-- [Setup Postman Integration Testing in Build](./Setup-Postman-Testing-in-Build)
-
+ 
 ###########################################################
 
 -  [Link-Azure Web App to Azure Container Repository](./Link-Azure-Web-App-To-Azure-Container-Repository)
-- [Link Repository to Web App for continuous integration/continuous deployment](./Link-Repository-to-Web-App-for-continuous-integration-continuous-deployment)
+ 
