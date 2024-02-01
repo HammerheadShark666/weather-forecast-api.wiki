@@ -37,7 +37,7 @@ The following steps are carried out.
 
 This step checks out the code from the repository so the workflow can use it.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/cb23aa2c-7ca2-49d6-9393-066a2bf507a0" width="50%"> 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/cb23aa2c-7ca2-49d6-9393-066a2bf507a0" width="60%"> 
 
 ### Run unit tests
       - name: Unit Tests
@@ -45,9 +45,7 @@ This step checks out the code from the repository so the workflow can use it.
 
 This step runs the unit tests project. 
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/07c3f3ae-cbf1-4f6a-bd67-1cecd9032b48" width="50%">
-
-
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/07c3f3ae-cbf1-4f6a-bd67-1cecd9032b48" width="60%">
 
 ### Compose Docker file
       - name: Compose Docker file and test container running
@@ -55,7 +53,9 @@ This step runs the unit tests project.
         run: |         
          docker-compose -f "docker-compose.yml" up -d   
 
-This step runs the docker container allow the project to run and be accessed.
+This step runs the docker container allow the project to run and be accessed. 
+ 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/4b3c6b8d-b93d-4e78-ae73-736cc8dd9332" width="60%">
 
 ### Netstat
       - name: Netstat
@@ -63,6 +63,9 @@ This step runs the docker container allow the project to run and be accessed.
          netstat -tulpn 
 
 This steps runs netstat to show network status and protocol data.
+
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/a98cd76f-f49b-41b2-b4b5-6d9808a6094b" width="60%">
+ 
 
 ### Docker ps
       - name: Docker ps
