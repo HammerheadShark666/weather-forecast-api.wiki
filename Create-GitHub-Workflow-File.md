@@ -37,7 +37,7 @@ The following steps are carried out.
 
 This step checks out the code from the repository so the workflow can use it.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/cb23aa2c-7ca2-49d6-9393-066a2bf507a0" width="60%"> 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/cb23aa2c-7ca2-49d6-9393-066a2bf507a0" width="70%"> 
 
 ### Run unit tests
       - name: Unit Tests
@@ -45,7 +45,7 @@ This step checks out the code from the repository so the workflow can use it.
 
 This step runs the unit tests project. 
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/07c3f3ae-cbf1-4f6a-bd67-1cecd9032b48" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/07c3f3ae-cbf1-4f6a-bd67-1cecd9032b48" width="70%">
 
 ### Compose Docker file
       - name: Compose Docker file and test container running
@@ -55,7 +55,7 @@ This step runs the unit tests project.
 
 This step runs the docker container allow the project to run and be accessed. 
  
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/4b3c6b8d-b93d-4e78-ae73-736cc8dd9332" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/4b3c6b8d-b93d-4e78-ae73-736cc8dd9332" width="70%">
 
 ### Netstat
       - name: Netstat
@@ -64,7 +64,7 @@ This step runs the docker container allow the project to run and be accessed.
 
 This steps runs netstat to show network status and protocol data.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/a98cd76f-f49b-41b2-b4b5-6d9808a6094b" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/a98cd76f-f49b-41b2-b4b5-6d9808a6094b" width="70%">
  
 
 ### Docker ps
@@ -74,7 +74,7 @@ This steps runs netstat to show network status and protocol data.
 
 This step shows a list of running Docker containers.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/5f9190ee-fd41-40ba-824d-407fca575743" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/5f9190ee-fd41-40ba-824d-407fca575743" width="70%">
 
 ### Test Container Running
       - name: Test container running
@@ -84,7 +84,7 @@ This step shows a list of running Docker containers.
 
 This step runs curl command against the containerized app url to see if it is working.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/e20a6915-0f9e-4c4c-8d7d-2224489c0236" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/e20a6915-0f9e-4c4c-8d7d-2224489c0236" width="70%">
 
 ### Install the newman command line utility
       - name: Install newman
@@ -93,7 +93,7 @@ This step runs curl command against the containerized app url to see if it is wo
 
 This step install the newman, which is used to run Postman integration test against the running project.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/a31cb10a-827b-4f17-8121-aabe35135c9e" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/a31cb10a-827b-4f17-8121-aabe35135c9e" width="70%">
 
 ### Run newman postman collection tests
       - name: run postman collection tests on newman
@@ -102,7 +102,7 @@ This step install the newman, which is used to run Postman integration test agai
 
 This step runs the Postman collection file that is in the repository from the newman app, passing in the environment file.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/970cc351-2f57-40c0-8fb1-bc61896b350f" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/970cc351-2f57-40c0-8fb1-bc61896b350f" width="70%">
 
 ### Azure Registary Docker login
       - name: 'Azure Docker Login'
@@ -114,7 +114,7 @@ This step runs the Postman collection file that is in the repository from the ne
 
 This step logs into the Azure Container Registry.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/1b8a9c77-808b-43a2-b4dd-eeeffe8bab81" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/1b8a9c77-808b-43a2-b4dd-eeeffe8bab81" width="70%">
 
 ### Push Docker container to Azure Container Registry
       - name: Build the frontend image and push it to ACR
@@ -127,7 +127,7 @@ This step logs into the Azure Container Registry.
 
 This step builds and pushes the project to the Azure Container Registry repository.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/0841bd61-4729-4f09-9c34-756540507dd3" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/0841bd61-4729-4f09-9c34-756540507dd3" width="70%">
 
 ### Stop Docker containers
       - name: Stop containers
@@ -136,5 +136,5 @@ This step builds and pushes the project to the Azure Container Registry reposito
 
 This step stops the running Docker container.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c7300fc1-4585-4888-982d-28c8ea32ba76" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c7300fc1-4585-4888-982d-28c8ea32ba76" width="70%">
 
