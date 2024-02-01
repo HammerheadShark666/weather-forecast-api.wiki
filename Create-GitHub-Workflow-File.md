@@ -3,7 +3,7 @@ The workflow file carries out all the instructions necessary to push the project
 
 If any of the steps fail then the workflow fails and the project won't be deployed to Azure.
 
-# Workflow sections
+## Workflow sections
 
 ## On
 
