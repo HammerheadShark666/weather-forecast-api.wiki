@@ -1,6 +1,6 @@
 ### Create Azure Container Repository
 
-In Azure go to Container registries page and select create.  Enter fields and create the container registry.
+In Azure go to the Container registries page and select create.  Fill in the fields and create the container registry.
 
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/8c521914-b138-4c97-9a19-325b4f907112" width="50%">
 
