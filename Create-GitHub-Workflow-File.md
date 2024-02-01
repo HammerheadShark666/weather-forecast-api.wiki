@@ -136,5 +136,5 @@ This step builds and pushes the project to the Azure Container Registry reposito
 
 This step stops the running Docker container.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c7300fc1-4585-4888-982d-28c8ea32ba76" width="70%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c7300fc1-4585-4888-982d-28c8ea32ba76" width="50%">
 
