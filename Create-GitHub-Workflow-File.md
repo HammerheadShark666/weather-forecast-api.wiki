@@ -138,3 +138,8 @@ This step stops the running Docker container.
 
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c7300fc1-4585-4888-982d-28c8ea32ba76" width="50%">
 
+### Complete Workflow Run
+
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/24246f99-067f-4753-85b0-e7857503db17" width="70%">
+
+
