@@ -37,11 +37,17 @@ The following steps are carried out.
 
 This step checks out the code from the repository so the workflow can use it.
 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/cb23aa2c-7ca2-49d6-9393-066a2bf507a0" width="50%"> 
+
 ### Run unit tests
       - name: Unit Tests
         run: dotnet test WeatherForecast.Test/WeatherForecast.Test.csproj --logger "console;verbosity=detailed"
 
 This step runs the unit tests project. 
+
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/07c3f3ae-cbf1-4f6a-bd67-1cecd9032b48" width="50%">
+
+
 
 ### Compose Docker file
       - name: Compose Docker file and test container running
