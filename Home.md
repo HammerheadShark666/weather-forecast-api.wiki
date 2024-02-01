@@ -30,7 +30,7 @@ The demon was set up using the following stages:
 - [Add Project to Repository](./Add-Project-to-Repository)
 - [Create Postman Tests](./Create-Postman-Tests)
 - [Integrate Postman and GitHub](./Integrate-Postman-And-GitHub)
-
+- [Create Azure Container Repository](./Create-Azure-Container-Repository)
 
 ###########################################################
 
@@ -38,7 +38,7 @@ The demon was set up using the following stages:
 
 
 
-- [Create Azure Container Repository](./Create-Azure-Container-Repository)
+
 - [Create Azure Web App](./Create-Azure-Web-App)
 - [Link-Azure Web App to Azure Container Repository](./Link-Azure-Web-App-To-Azure-Container-Repository)
 - [Create GitHub Workflow File](Create-GitHub-Workflow-File)
