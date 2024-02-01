@@ -114,7 +114,7 @@ This step runs the Postman collection file that is in the repository from the ne
 
 This step logs into the Azure Container Registry.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/1b8a9c77-808b-43a2-b4dd-eeeffe8bab81" width="70%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/1b8a9c77-808b-43a2-b4dd-eeeffe8bab81" width="50%">
 
 ### Push Docker container to Azure Container Registry
       - name: Build the frontend image and push it to ACR
