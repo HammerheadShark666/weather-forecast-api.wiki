@@ -32,17 +32,17 @@ The demon was set up using the following stages:
 - [Integrate Postman and GitHub](./Integrate-Postman-And-GitHub)
 - [Create Azure Container Repository](./Create-Azure-Container-Repository)
 - [Create Azure Web App](./Create-Azure-Web-App)
-
+- [Create GitHub Workflow File](Create-GitHub-Workflow-File)
+- [Complete Workflow File](Complete-Workflow-File)
 
 ###########################################################
 
-- [Create GitHub Workflow File](Create-GitHub-Workflow-File)
 
 
 
 
 
-- [Create GitHub Workflow File](Create-GitHub-Workflow-File)
+
 - [Deploy repository to Web App](./Deploy-repository-to-Web-App)
 - [Setup Unit Testing in Build](./Setup-Unit-Testing-in-Build)
 - [Setup Postman Integration Testing in Build](./Setup-Postman-Testing-in-Build)
