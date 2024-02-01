@@ -36,19 +36,18 @@ The demon was set up using the following stages:
 
 ###########################################################
 
+- [Create GitHub Workflow File](Create-GitHub-Workflow-File)
 
 
 
 
 
-
-- [Link-Azure Web App to Azure Container Repository](./Link-Azure-Web-App-To-Azure-Container-Repository)
 - [Create GitHub Workflow File](Create-GitHub-Workflow-File)
 - [Deploy repository to Web App](./Deploy-repository-to-Web-App)
-
-- [Link Repository to Web App for continuous integration/continuous deployment](./Link-Repository-to-Web-App-for-continuous-integration-continuous-deployment)
-
 - [Setup Unit Testing in Build](./Setup-Unit-Testing-in-Build)
 - [Setup Postman Integration Testing in Build](./Setup-Postman-Testing-in-Build)
 
 
+
+-  [Link-Azure Web App to Azure Container Repository](./Link-Azure-Web-App-To-Azure-Container-Repository)
+- [Link Repository to Web App for continuous integration/continuous deployment](./Link-Repository-to-Web-App-for-continuous-integration-continuous-deployment)
