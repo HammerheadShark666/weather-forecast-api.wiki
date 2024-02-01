@@ -7,7 +7,7 @@ To add the .NET Api project to the repository, carry out the following steps.
 
 2) Open Git Bash in the folder that you want to the project to be in and run the git clone command with the SSH value you copied.
 
-      `git@github.com:HammerheadShark666/weather-forecast-api.git`
+      `git clone git@github.com:HammerheadShark666/weather-forecast-api.git`
  
 3) A folder for the repository will have been created, copy the .NET Api project into the repository folder.  The repository folder should
    look like this.
