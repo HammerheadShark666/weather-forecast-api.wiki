@@ -127,6 +127,13 @@ This step logs into the Azure Container Registry.
 
 This step builds and pushes the project to the Azure Container Registry repository.
 
+The tags property contains:
+
+    tags: ${{ secrets.REGISTRY_LOGIN_SERVER }}/weatherforecastapidemo:latest
+
+This tag contains the Azure Container Registry Server, the container name and a 'latest' tag.  The 'latest' tag is also the tag in the 
+app service tag.  The 'latest' tag is used to connect the repository Container Registry to the Service App via the WebHook.
+
 <img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/0841bd61-4729-4f09-9c34-756540507dd3" width="70%">
 
 ### Stop Docker containers
