@@ -22,5 +22,8 @@ For the Docker variables add the server name, username and password that where c
 
 For the WEBSITES_PORT variable, set it to the port that was declared in the docker-compose.yml file in the GitHub repository, in this case it was 8080.
 
+### Set Deployment Center
 
+The image is the name of the repository in the Container Registry.
 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/df758627-655d-4519-9111-6dcdd43ea801" width="75%">
