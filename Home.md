@@ -22,7 +22,7 @@ The following applications/features where used for this demo:
 
 ### Stages
 
-The demon was set up using the following stages:
+The project was set up using the following stages:
 
 - [.NET Api Project](./.NET-Api-Project)
 - [Create Git Repository](./Create-Git-Repository)
