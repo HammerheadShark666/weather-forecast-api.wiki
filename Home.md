@@ -34,11 +34,5 @@ The demon was set up using the following stages:
 - [Create Azure Web App](./Create-Azure-Web-App)
 - [Create GitHub Workflow File](Create-GitHub-Workflow-File)
 - [Complete Workflow File](Complete-Workflow-File) 
-
- 
-###########################################################
-
- 
-
 - [Run Workflow to Deploy Repository to Web App](./Run-Workflow-to-Deploy-Repository-to-Web-App)
   
