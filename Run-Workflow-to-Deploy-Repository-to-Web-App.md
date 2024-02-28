@@ -1,17 +1,32 @@
 
+
 ## Workflow Triggers
 
-There are 4 ways to trigger the workflow.
+There are 3 ways to trigger the workflow.
 
-### Pull Request
+### 1) Pull Request
 
-### Change Code
+After pushing a branch to GitHub, create a Pull Request to merge the branch into main branch and trigger the workflow.
+ 
+#### Create Pull Request
 
-### Run Workflow
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/7cadf8fe-ee76-4af0-9d0c-a8d2338285b4" width="50%"> 
 
-### Rerun Workflow
+#### Merge branch into main
 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/faba0560-3330-4d0e-a4e4-a06c08ef9d63" width="50%">
 
+### 2) Change Code
+
+In GitHub on the Code page, select main branch and make a change to a file, save and choose to merge the change into main branch to trigger workflow.
+
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/7e2dd415-0368-4d12-8b45-50a16e09f95a" width="50%">
+
+### 3) Run Workflow
+
+Click on the workflow file and choose to run the workflow.
+
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/13372651-79b8-4cdd-a1f4-7ef8470235a3" width="50%">
 
 ## First Workflow Run
 
