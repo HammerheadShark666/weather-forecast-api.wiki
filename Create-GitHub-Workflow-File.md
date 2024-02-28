@@ -102,9 +102,9 @@ This step install the newman, which is used to run Postman integration test agai
 
 This step runs the Postman collection file that is in the repository from the newman app, passing in the environment file.
 
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c3f312a1-d179-4be6-9731-528fcb5e1935" width="70%">
-<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/6085e419-3ece-4387-b639-57d0fb34a286" width="70%"> 
- 
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/c3f312a1-d179-4be6-9731-528fcb5e1935" width="60%">
+<img src="https://github.com/HammerheadShark666/weather-forecast-api/assets/103519731/580c0e5c-8fb4-4f7c-9cfc-ed212a26a7bf" width="60%"> 
+
 ### Azure Registary Docker login
       - name: 'Azure Docker Login'
         uses: azure/docker-login@v1
